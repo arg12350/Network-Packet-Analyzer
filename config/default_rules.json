@@ -1,0 +1,8 @@
+{
+  "window_seconds": 60,
+  "unique_destination_ports": 15,
+  "dns_queries_per_source": 100,
+  "icmp_packets_per_source": 50,
+  "repeated_syn_attempts": 10,
+  "source_bytes": 10000000
+}
